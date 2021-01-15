@@ -1,0 +1,1 @@
+Welcome to the Distant Worlds Project Lore wiki! Here you will find all the lore used by The Distant Worlds Project's heavy roleplaying server for SS13. This page will go over the basics of the lore that everyone is expected to know. 
